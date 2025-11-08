@@ -1,8 +1,27 @@
-# Welcome to your Expo app 👋
+# VOID
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A minimal, elegant journal app built with React Native and Expo. Write your thoughts into the void with a clean black & white aesthetic.
 
-## Get started
+![homepage](media.png)
+
+## Features
+
+- **Minimal Design** - Pure black and white monochrome interface
+- **Quick Entry** - Draggable FAB button for instant journal creation
+- **Contribution Calendar** - GitHub-style activity tracker to visualize your writing streak
+- **Local Storage** - All entries stored privately on your device with AsyncStorage
+- **iOS-Native Animations** - Smooth spring animations and liquid glass blur effects
+- **No Distractions** - Clean interface with no unnecessary UI elements
+
+## Tech Stack
+
+- **React Native** - Cross-platform mobile framework
+- **Expo SDK 54** - Development platform and tooling
+- **React Navigation** - Native stack navigation
+- **AsyncStorage** - Local data persistence
+- **Expo Blur** - iOS-style backdrop blur effects
+
+## Installation
 
 1. Install dependencies
 
@@ -10,41 +29,40 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npm install
    ```
 
-2. Start the app
+2. Start the development server
 
    ```bash
-   npx expo start
+   npm start
    ```
 
-In the output, you'll find options to open the app in a
+3. Run on your device
+   - Scan the QR code with **Expo Go** (Android) or **Camera app** (iOS)
+   - Press `i` for iOS simulator
+   - Press `a` for Android emulator
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Project Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+src/
+├── screens/
+│   ├── JournalListScreen.js    # Main screen with entry list & calendar
+│   ├── JournalEntryScreen.js   # Create/edit entry screen
+│   └── CardsScreen.js           # (Placeholder for future features)
+├── storage.js                   # AsyncStorage CRUD operations
+└── theme.js                     # Black & white color scheme
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Design Philosophy
 
-## Learn more
+VOID embraces minimalism and focus. The monochrome palette removes color distractions, while the contribution calendar gamifies consistency. The draggable FAB and center-screen modal make capturing thoughts effortless.
 
-To learn more about developing your project with Expo, look at the following resources:
+## Future Plans
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- Export entries as plain text
+- Search and filter functionality
+- Tags and categories
+- Optional cloud sync
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+**Built with ◼️ and ◻️**
